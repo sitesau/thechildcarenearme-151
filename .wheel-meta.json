@@ -1,0 +1,22 @@
+{
+  "wheel_id": 989,
+  "structure": "umbrella",
+  "slug": "thechildcarenearme-151",
+  "project": "childcare-centres-australia-suburb-guide-a8ed91e135a439e89f57ca",
+  "parent_t1_ref": "thechildcarenearme-015",
+  "node_role": "buffer",
+  "money_target": "thechildcarenearme.com.au",
+  "primary_kw": "childcare centres australia suburb guide",
+  "intended_url": "https://sitesau.github.io/thechildcarenearme-151/",
+  "tier": "T2",
+  "writeback_nonce": "2aaced9587083309",
+  "links": [
+    {
+      "target_url": "https://sites-e470-1.web.app/childcare-centres-australia-015/",
+      "anchor": "Childcare Centres Australia: A Practical Family Checklist",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
